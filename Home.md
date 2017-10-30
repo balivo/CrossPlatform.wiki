@@ -1,6 +1,6 @@
-# O que é CrossPlatform "Design Pattern"?
+# O que é CrossPlatform Design Pattern?
 
-**CrossPlatform "Design Pattern"** ou simplesmente **CrossPlatform** é uma biblioteca que tem como objetivo oferecer aos desenvolvedores todos os artefatos básicos para implementação de uma arquitetura baseada em nano/micro serviços, focada em desenvolvimento multi-plataforma.
+**CrossPlatform Design Pattern** ou simplesmente **CrossPlatform** é uma biblioteca que tem como objetivo oferecer aos desenvolvedores todos os artefatos básicos para implementação de uma arquitetura baseada em nano/micro serviços, focada em desenvolvimento multi-plataforma.
 
 O padrão é foca em maximizar o compartilhamento de código entre ambientes (Desktop, Web, Mobile, etc...), com objetivo de otimizar o tempo de desenvolvimento e manutenção da aplicação.
 
